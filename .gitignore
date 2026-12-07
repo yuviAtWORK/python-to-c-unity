@@ -1,0 +1,26 @@
+# Unity standard .gitignore
+
+# Unity generated
+[Tt]emp/
+[Oo]bj/
+[Bb]in/
+[Ll]ibrary/
+[Aa]pp_Data/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]nity[Pp]ackages/
+
+# Metadata files
+*.meta.meta
+
+# Visual Studio / IDE
+.vs/
+.idea/
+*.userprefs
+*.usertasks
+
+# OS generated
+.DS_Store
+Thumbs.db
+Thumbs.db:compatable

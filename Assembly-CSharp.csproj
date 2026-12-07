@@ -1,0 +1,1972 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.20506</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <RootNamespace></RootNamespace>
+    <ProjectGuid>{C15B1DBE-A4D9-C34D-5287-FDC4B3D73325}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <BaseDirectory>.</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Temp\Bin\Debug\</OutputPath>
+    <DefineConstants>UNITY_2021_3_10;UNITY_2021_3;UNITY_2021;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2019_1_OR_NEWER;UNITY_2019_2_OR_NEWER;UNITY_2019_3_OR_NEWER;UNITY_2019_4_OR_NEWER;UNITY_2020_1_OR_NEWER;UNITY_2020_2_OR_NEWER;UNITY_2020_3_OR_NEWER;UNITY_2021_1_OR_NEWER;UNITY_2021_2_OR_NEWER;UNITY_2021_3_OR_NEWER;PLATFORM_ARCH_64;UNITY_64;UNITY_INCLUDE_TESTS;USE_SEARCH_ENGINE_API;USE_SEARCH_TABLE;USE_SEARCH_MODULE;USE_PROPERTY_DATABASE;USE_SEARCH_EXTENSION_API;SCENE_TEMPLATE_MODULE;ENABLE_AR;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_EVENT_QUEUE;ENABLE_MICROPHONE;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_TEXTURE_STREAMING;ENABLE_VIRTUALTEXTURING;ENABLE_UNET;ENABLE_LZMA;ENABLE_UNITYEVENTS;ENABLE_VR;ENABLE_WEBCAM;ENABLE_UNITYWEBREQUEST;ENABLE_WWW;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_COLLAB;ENABLE_CLOUD_SERVICES_COLLAB_SOFTLOCKS;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;ENABLE_MANAGED_AUDIO_JOBS;ENABLE_MANAGED_UNITYTLS;INCLUDE_DYNAMIC_GI;ENABLE_SCRIPTING_GC_WBARRIERS;PLATFORM_SUPPORTS_MONO;RENDER_SOFTWARE_CURSOR;ENABLE_VIDEO;ENABLE_ACCELERATOR_CLIENT_DEBUGGING;PLATFORM_STANDALONE;TEXTCORE_1_0_OR_NEWER;PLATFORM_STANDALONE_WIN;UNITY_STANDALONE_WIN;UNITY_STANDALONE;ENABLE_RUNTIME_GI;ENABLE_MOVIES;ENABLE_NETWORK;ENABLE_NVIDIA;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_OUT_OF_PROCESS_CRASH_HANDLER;ENABLE_CLUSTER_SYNC;ENABLE_CLUSTERINPUT;PLATFORM_UPDATES_TIME_OUTSIDE_OF_PLAYER_LOOP;GFXDEVICE_WAITFOREVENT_MESSAGEPUMP;ENABLE_WEBSOCKET_HOST;ENABLE_MONO;NET_STANDARD_2_0;NET_STANDARD;NET_STANDARD_2_1;NETSTANDARD;NETSTANDARD2_1;ENABLE_PROFILER;DEBUG;TRACE;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_DIRECTOR;ENABLE_LOCALIZATION;ENABLE_SPRITES;ENABLE_TERRAIN;ENABLE_TILEMAP;ENABLE_TIMELINE;ENABLE_LEGACY_INPUT_MANAGER;UNITY_POST_PROCESSING_STACK_V2;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Temp\bin\Release\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+    <AllowUnsafeBlocks>False</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoConfig>true</NoConfig>
+    <NoStdLib>true</NoStdLib>
+    <AddAdditionalExplicitAssemblyReferences>false</AddAdditionalExplicitAssemblyReferences>
+    <ImplicitlyExpandNETStandardFacades>false</ImplicitlyExpandNETStandardFacades>
+    <ImplicitlyExpandDesignTimeFacades>false</ImplicitlyExpandDesignTimeFacades>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ProjectTypeGuids>{E097FAD1-6243-4DAD-9C02-E9B9EFC3FFC1};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <UnityProjectGenerator>Package</UnityProjectGenerator>
+    <UnityProjectGeneratorVersion>2.0.16</UnityProjectGeneratorVersion>
+    <UnityProjectType>Game:1</UnityProjectType>
+    <UnityBuildTarget>StandaloneWindows64:19</UnityBuildTarget>
+    <UnityVersion>2021.3.10f1</UnityVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <Analyzer Include="C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\Extensions\Microsoft\Visual Studio Tools for Unity\Analyzers\Microsoft.Unity.Analyzers.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\NoteGenerator_Melody.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIEditorSettings.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\SpectrumVisualizers\SpectrumVisualizer.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIPanel.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\InputHandler.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\MusicGenerator.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\ImageFader.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\TooltipManager.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIWorldDragElement.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\SpriteFade.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\InstrumentFXPanelUI.cs" />
+    <Compile Include="Assets\Scripts\pythonIntegrator.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\FmodMasterFXPanelUI.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\MusicGeneratorHandler.cs" />
+    <Compile Include="Assets\Scripts\Main_Menu.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIMeasureEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\ConfigurationData.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\SynthSettingsUIPanel.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PercussionEditorController.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIDisplayEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\AddressableManagement\AddressableDictionary.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasureTimeSignature.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIFallingNote.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\GlobalEffectsPanel.cs" />
+    <Compile Include="Assets\Scripts\DropShadow.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\RegularMeasure.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIScrollElement.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\UndoHandle.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\EditorInstrumentDisplay.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeshFader.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\TimeSignature.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIInstrumentListScrollView.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\InstrumentHandler.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasureEditorNote.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\DisplayEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\InstrumentListUIObject.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\RawAudioHandler.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIController.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\ClickPad.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\NotesGeneratedArgs.cs" />
+    <Compile Include="Assets\Scripts\scroltEXT.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\Demo.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\WaveformEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PercussionEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\BezierControl.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\ModeHandle.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\GeneralMenuPanel.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\LightFader.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\ScaleHandle.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\Fader.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIIntScroller.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasureDisplay.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UISlider.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\InstrumentSet.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\EditorHintDisplay.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\NoteGenerator_Rhythm.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\InstrumentPanelUI.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\EditorDisplayOverlay.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\ClipMeasure.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PanvelopeEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIIntScrollElement.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\NoteGenerator.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\ExampleSceneInstructions.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\InstrumentAudio.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\DemoLightObject.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\LeitmotifInstrumentEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\ColorPalette.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\ModUIObject.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UITMPDropdown.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Mods\GuaranteedGroupMod.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PMGLogo.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UITMPDropdownWrapper.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIHorizontalScrollBar.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\AddressableManagement\AddressableSpawnWasDestroyed.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasurePercussionEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\LeitmotifEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\AddressableManagement\AddressableManager.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\RhythmInstrumentOrb.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Mods\DuplicateInstrumentMod.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIEditorFXSettings.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\NotePlayedArgs.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\SpectrumVisualizers\OutputVisualizer.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PlayerController.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\WaterObject.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PercussionEditorBase.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PanelActivator.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Mods\GeneratorMod.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\EnvelopeEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\LeitmotifHintDisplay.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasureInstrumentEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\SynthPresetDropdown.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\InstrumentVariant.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Mods\GroupBehaviorMod.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasureEditorController.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIInstrumentDragElement.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\PMGAudioHandler.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PMGSlider.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\LeitmotifPercussionEditorInstrument.cs" />
+    <Compile Include="Assets\Scripts\Scene_manager.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIKeyboard.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PanelOption.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\KeyboardPercussionInstrument.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\LineFader.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\UnityAudioHandler.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Mods\ExampleMod.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Instrument.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PercussionInstrumentDisplayOverlay.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\LeitmotifNote.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\ChordProgressions.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\AdvancedSettingsPanel.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\InstrumentListPanelUI.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\Tooltip.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\MusicConstants.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIModsEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\NoteGenerator_Lead.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\AddressableManagement\AddressableSpawnRequest.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\ListArray.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UITooltipObject.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\BezierControlData.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\WaveformUIPanel.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\DemoParameters.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\ForcedPercussionNotes.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PanelToggle.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\FmodInstrumentFXPanelUI.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\FmodAudioHandler.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UITextField.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\SynthHandler.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\MouseCursor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Measure.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\LeitmotifController.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIManager.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Leitmotif.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\ClipNotesMeasure.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\SynthConstants.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UILeitmotifEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\BounceLight.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\SpectrumVisualizers\DBVisualizer.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\SingleClip.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\MusicHandle.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\BezierEditorPanel.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\SpectrumVisualizers\AudioVisualizer.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\PercussionEditorInstrument.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIKeybinds.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIToggleGroup.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\SynthPresets.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIToggle.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\LeitmotifPercussionEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\BezierControlPoint.cs" />
+    <Compile Include="Assets\Scripts\animatitons.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasureEditorPercussionEditorInstrument.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\Mods\PlayNoteOverrideBaseMod.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIColorScroller.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\IKeyboardNoteDisplay.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIKey.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\DemoOnClick.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MusicGeneratorUIPanel.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIWaveformEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\RhythmInstrumentOrbManager.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Scripts\RepeatMeasure.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasureEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIPercussionEditor.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MasterFXPanelUI.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\UIColorScrollElement.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\Examples\Scripts\DemoSpawn.cs" />
+    <Compile Include="Assets\MusicGeneratorMain\Assets\UIEditor\Scripts\MeasureEditorNoteData.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3c6d7849-4fc2-459f-bd59-548aee622dd3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a7be2c96-cf8b-47c1-9400-e0ad34fcf15a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c460319c-db8d-4430-a2e4-2488a341c21a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2727e198-9aad-40ba-afcf-68b96567de35}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{2973200f-4899-4764-a74e-8dcef3c2311f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f0a3a8a0-d992-4dc1-a390-eb3582ac702c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d1bec4e4-daf1-4966-af27-50691abcc77c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9a6587e3-32c8-4f2c-8407-4b6ced934e95}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{89174c79-4e41-4ac9-8fc5-93807011bc6f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5c179b5e-b0ee-4989-98b1-415860f66985}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{978790ed-ed31-432d-bd24-fb9517da8513}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4d8715b2-bd71-4e70-9470-975c068dab54}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f742fd46-a434-4b23-9ff4-e39940f5fd0e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{200cb967-b056-45a4-bc1e-7c1dd417d77b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5f0d45fd-c499-44c4-ba4a-f6657ba4d571}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{84a1aebd-3116-4888-9746-34dcf0931034}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b7ec844f-ad4b-4252-b12f-c26ecd2b8335}.xml" />
+    <None Include="Assets\Shaders\UIBlur.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7a1855a3-a4d1-4235-962d-99e2230de03d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a8c70f1d-ce7a-474f-b9f5-58bde3e39075}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro.cginc" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a5ac7050-d37c-4cdf-b732-74acdb32869b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7e0b8843-3661-4a54-b1bb-d3d880a30dd6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2ffd89c6-0d88-4513-8f9a-9147cc3302eb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Tutorial.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{09cb3691-d2a9-4cd3-8152-5c512e7f4bf8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\SeriousMarch.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_ColdCase.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f808a0e3-9729-4aa6-b53f-21d3accd7a82}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e76978d9-af0d-4b1d-bf39-80ad67d7275e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cfbaac02-b8f7-41b4-b269-dd59a75b04ec}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{51d289c0-45dc-4ac3-80da-727aeb42b614}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f596da73-3b87-4efe-a117-7f3b3a60f27a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ec2d69d7-da2e-4145-b56f-3d4f11005b41}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d835e469-8dd9-4dc6-b177-5b83df3a06e1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f055accc-f40b-4951-9cb1-10de32468ce7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d1ee07f6-fd87-4041-98a1-0d7f68e5f61e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{eb44692e-bb3c-4611-8ae9-ef22b00e0144}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{934c97f9-1280-4424-836e-bc4676414464}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{19c10530-0cb9-483c-807a-16acdaf5d44b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{08d6b5e2-8600-41cc-900e-3f9ac8691ecc}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{50a1b45c-4d01-41f5-9f98-a2e4c3b9291c}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{552a92f9-3599-4d47-b9c0-30f77cf7d3fd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_December.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{65316819-34c0-4c4b-8199-69d8acc3b824}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{735ceba2-4368-4d6c-bdd9-37c084741e5f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{262a3fd8-35e6-49b8-914a-8f44f2af53fb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bad78504-7ba7-4848-9afa-9c86b99013d8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4c59728d-dc52-4048-a2ca-2a732879d067}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{adc36e73-b777-401c-9864-a85bbe4795b0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a6c94a96-68ab-420d-8adc-7fdd28350038}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{799934e3-9fc7-438d-99f9-e472648dc6b3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1db5c668-9165-4b1d-83b5-4d7323baa561}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{2c269d97-5193-466f-914c-4b5fdf2c2e3a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1f0a7eec-ae3f-4266-bf36-28cd57fc723b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2d0bdcc7-367f-4768-aa84-9c287c114891}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{726bb018-f029-4f7f-b7d1-d16c79a8bbf7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{42bef51e-eb3b-4578-9c8b-4d10e5d40fea}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3328b567-7416-4825-8282-73942b1ab249}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{94717e9b-3de8-48e8-93a3-bd62bcc17225}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{98e135fa-4689-4b92-b405-b165524501a9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4caff3d8-9b1b-421e-8563-e5a34d79503c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Tragic.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{eec95117-b53b-4874-83b1-f793a55fa91b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4200faf6-18a4-44fa-8a4e-222e4e491c58}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{952016a2-9e98-4100-886d-46903ab3436e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6a267f4e-b3fd-444d-b42e-d01f8d5ed845}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bc570d04-b6fd-4ccc-8eea-8591e3ca384c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7bd95eaa-bd9d-4f79-af33-88d73ebedc3d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{af0e3ee2-cf31-4de5-baab-86c197ef691b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{01a98745-5df2-4322-aaec-3d460c3a7dec}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_GreyRidge.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d16cef71-ab13-489e-a514-9a0e2f1982e7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{388c50e3-2be1-4eca-9418-98d6ed91e8e7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{e7520a75-7936-4fc3-82cb-2b2c262bdd2f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0d84f950-94b2-4dce-89f3-f3b8dedd954e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bb40f168-e657-479d-a9b0-74f8e10e4ff6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6f561ac5-6ec8-4bfc-a046-10573ac1955e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8bfe68e5-ef19-4b04-b428-dc63e0bf00f5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\OO_SimdayMorningHijinx.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Default.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e48b19e0-d546-47a4-923b-b0a7c07d8c21}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\Winter_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4b24df19-d190-4c14-99e5-8af53c3d80d8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0ee2c632-df39-4750-9f4b-5a71e16ff7dd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e12ee3d9-90df-4d0e-96f4-fbfdc4986a0c}.xml" />
+    <None Include="Assets\Shaders\UIBlur_Shared.cginc" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{50667f1e-5b75-4335-9709-962cfe34f48d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\LegendOfWind_GroupBehaviorMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9e86acb5-f1c8-45e5-8afc-52b65f34bc07}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\SandboxFolder\{b58dacaa-e6db-45f0-83e2-9e5d5b2786fa}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0c5f6c66-3abe-4e81-a533-f776b704f490}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f35f1e39-1af2-44a7-86df-45e0dbff9fdc}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{712f1391-6c45-47a7-b678-c89190292a90}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1842630c-0b8c-4fba-9b8c-596798e796e5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d8575ac8-921d-426b-9b23-0ffb09d70d5b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{67068c57-a83d-4931-9e4a-96cddbed816b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1d308a09-41cf-4980-9d69-31d915ec17d3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fd87efeb-bc65-483b-81cc-8937a8b2cf76}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fe68489d-742a-4b69-bcc9-e02db5ef6996}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6f82f3c0-1831-49f7-bace-807eb772a704}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{368eb1a6-a602-489b-a799-b5490946a352}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{d193e59a-441f-4ce4-9823-e4bf6ad413d1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a48b1352-e4de-4b94-9d9c-f8ef78196e9f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b108f3dc-7173-40d2-bc4f-dbe91482c483}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ff4ff45e-59c8-4750-a830-ef5507f751d5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a1285776-045d-4acf-b90b-7ca12b9986b3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{c5af3130-8ed6-48d8-9361-74e80a3407bd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a4790dea-7c74-458c-987e-f1ed78f43e0c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1a46aae9-ffa6-436e-a86d-521fe1c165bb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3caa68dd-a784-439d-a19e-6876559426be}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4181836a-1148-4111-9ca1-92af9eaf5347}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Appalachian.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d568edd2-0077-4018-8849-975388ae5618}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{df3afb5b-cfb1-487f-a940-a897ea3074b4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2db10405-c828-4b28-9c1a-097b2b19fa3a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{6bf0dce1-e511-4e12-a8fc-b7d5c142f6e9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7a16a3b6-520c-4da4-acbd-bcc9d797279a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{feaa820a-28b9-4924-a132-d48e6797b34c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bcadb536-ea18-4cf6-bed6-9ad7d4c963e8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{94c2fc77-7e4a-461e-8b0c-0efa75c9de46}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d4857249-1d0f-4b07-a9b6-5119476c19b1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7989c734-6345-4e15-ba4c-dfaacd4c6f81}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{7984eb18-cdb9-487e-820e-2a980b47875f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{502b0ad3-16c8-4d71-a794-20f71547ba3a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_November.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d54bd6c3-99ae-42f9-b3a1-741e31c003e7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7a4fedea-407c-4c8b-97f3-dfba3fdfd1cb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cff5947f-62b2-4746-aad3-3d1b419d0996}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Asset\{f1ead7b4-4ee1-4805-b6aa-b60951e1fb8b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8233c82b-db40-4f27-bf27-05ad05c98ae6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9e5f7efb-8f5d-4fc3-b02d-9ae5c94589d7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ab389467-bc7b-462d-83f6-9955eff4c0e7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4621413c-a856-4379-bd02-8c360fb5c142}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\InstrumentClips\NewClip.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d3c28685-2d65-49b4-9daa-cbc72b005cc9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6a504bbc-02b8-4559-80f8-2e2efdca6c98}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1845a177-dab1-4efd-9c2c-3cabf13dd49e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{64725d4a-c31d-441c-a457-b64e6820f194}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{95f2c259-26a5-44d8-aec2-791b71c183c5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8b645544-8d13-443c-9c45-cd6c46d9df1b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPresetFolder\{560730e1-b882-47d8-9628-071b96244d64}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{b07f6698-b5d3-4d1f-9c98-eaa1afa762ee}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cd7bee18-b49f-43c4-95a3-ecf16e376b7a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{94379660-048b-4e0a-87b3-8c650995862f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f94cecb1-0349-4ebe-acac-19d7c5c02606}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d79d31ee-fd82-47ef-8b09-a7528eb99639}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2111a100-f6ff-47b3-9835-3afd1af48272}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{ddb1b24f-7eb8-453e-869f-d24965ec3779}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8809c505-a94b-4b9b-aa84-477ecc1426f5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{ea17f7ec-bc5f-4189-bd6f-0e3e08143a0b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{23d45fd6-831b-4626-993a-22b7cfd29dbf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d9ad007f-f085-4110-b700-abe334abc338}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{412bdcc6-1a4b-4838-8112-6aec3709d9b0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2dcf05fb-1d64-47eb-91b3-e9044f401754}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e3ae2429-63f1-4035-83b8-a14a426aa0a2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2ae834dc-0a30-49ea-859d-3ec03d7b4c93}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a2999b60-5662-47b4-949e-c8fa88ebeb4a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{edc37779-d1e4-4f57-a5cb-fdc1f59b9acd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{00021d14-e686-404b-994e-d2f296ab8555}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{194f5386-a898-4c1d-b1fd-ea033e02b894}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c9e10386-fdd4-4199-a3d1-a0d7daa7cf4e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{9d1b330b-5103-4b6c-b2dd-7c00e41966ed}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{46e48f4d-067f-452f-9613-f92c67d91c60}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{2b6ee652-1545-4f24-a0d8-f758dafd97dc}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{3195af1a-a5e0-40fa-b305-f9d7376ed4ea}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{22b5ae4d-c5ee-4ba1-8c78-f183e19b2509}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ccbb23d0-3fec-4543-9aa3-6bc9a24ccbf7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{55b09f24-6b30-4a81-9172-02783600669b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{d21fd68a-5695-4c1e-9760-db74edb91220}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f2ab507f-5f2c-4f75-b32e-c15e30f63611}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7a777fc3-6c13-48db-a6c1-606518d1297f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\Magical_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Adversity.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3db810ab-12b0-4bf9-a6d9-5fc8f125264c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f76db844-47ea-41a4-8eae-ad36d64eb6af}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{7a87850a-2d83-4b43-bd18-46d4fd6c36ad}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8c48e5fe-e211-4686-8ed3-949aa7e58b40}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a2825d6a-bc27-463c-9750-dbbb9d0189ce}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7e652526-e4b2-4999-a432-8254d2eb530f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Workspace.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d89e5365-a277-423c-9755-4f2a7f2c7f37}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{00c34a80-202d-45e6-959b-1285fcf5e24d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\TEST_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{bce8ed04-95a1-441a-85e4-2fc07922ab1b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c3e3e0c9-3c45-42df-a4c9-892d8fe37aac}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{e668d5c8-9a07-4d41-a3df-b88db320e1d7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Sleepwalk.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{5014a451-9406-437f-adae-1a674493c9d0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{a8df8ace-82ed-4ed1-b546-91b4f8d76945}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2c1bedee-5aa3-4904-8a86-13ac48e2f075}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{7b1ab4c0-da1c-4cd2-9771-882f7f40c76f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{28b05950-8a59-467f-803d-cf8584d38baa}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{8165b4e7-e3b7-4191-aa8b-c70f85b8983b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{96375405-47ec-461b-b8e2-cf8370cfe178}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d21f2b03-9a95-48e4-910a-8647ce3e0b00}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{485097fb-1da2-401a-be93-62500b1f9dec}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{76ba243e-11bb-4b5b-869d-c24d113897ae}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5f2b8d1e-f634-4c0d-8775-4443567a288e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7dad0d9e-a580-4a68-aac5-adc048c73807}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{11adf640-742d-402f-91a3-928a6982b1de}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{ded0c59c-2fd2-48ad-8fb4-da6a3d4fbd6b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{4085d035-cb24-44ea-b14c-64fdbe8124c1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\SpaceLair.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6335e431-8479-4b8a-b34f-4705a856b89a}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b4d3191b-6f1d-4fc3-8e51-c1823cecd2d4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{e80876c8-9c37-4313-95d1-b5dbb729416a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{28e8515c-b0dd-4211-ad44-26f98fd0b694}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\SpaceLair_GroupBehaviorMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{023f75c2-d911-4ccb-8aaa-6d82f4b4344c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{4d5e2fa3-bdfd-42ca-9de0-e39e99344de7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\UpToNoGood.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d8fd31ea-1064-41c9-acb3-b4749e63aca1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fd184928-7565-4b7f-aeba-c7a0e01f6572}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{08dc14ed-16eb-40b7-9f2d-c15eae402ccc}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{990555fe-20db-4bd4-853c-1f782717b571}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6ab76bb4-75b5-45ef-8042-706349677cb9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{338802e5-bf79-445c-855a-34debf23b381}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7f283c14-f986-476f-812a-87963f0aa95c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{eb987f52-57c1-4b4c-b325-c150baef6945}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{64241196-4ad5-4846-92f3-8c61f40a0019}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0639bddf-6023-468c-ac11-49f8d244a539}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ee379d18-16df-40a9-981c-615fc23cb6c6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{de8e38f6-58dc-4db6-b78c-6793a07d1ae9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c32cbbde-383f-4a95-9b69-eb32f4180798}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{99889e4f-7b36-4f99-a3eb-fdc93ce9d597}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ea48b39d-9fa8-412d-b76f-1571719c8d28}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{de2b086d-d821-49ec-b008-0f36cd17409a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4c70ee40-c299-4ba8-9e0f-19a4f95c0cd5}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3e6a5399-ac5a-430d-b8d6-5a97d8ecad14}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fe499702-95d7-4705-af93-bb868c803f48}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ab012102-a95f-4a53-9779-e8e043fc2fd1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e1e8a270-d490-4fa1-8f57-542ec8e755a5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e9fedc21-52dc-462e-a5e9-65ed719f76be}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{29a6fe96-d987-4d0e-852c-22fbf73c2024}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2853550d-5d1b-4cf8-9879-8160dd6ed147}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{08882ec6-b47d-4a9c-b3d6-c294a32b5361}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6adf10f9-e4b7-4264-b640-6838ff204206}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Platform\{7f3d07fd-de17-42ce-b86b-fac41c32a689}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{acc40c56-614b-465d-a091-433cf52a992e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{40678463-2c8b-4eb2-b224-44c79579dcd3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3919c34e-983e-4015-be76-1f661639b5bd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{25102291-8f36-48aa-af90-a40206124b4f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e92d6d6e-5138-4de5-8910-28d821b5953d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d5b3e1a2-025b-4e37-be21-16367860aa77}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2bfb5005-4e56-487a-a1bb-eadeb546cee3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a189aed5-cc82-4de2-aca1-648b79073d85}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9988ad08-2b5b-4ba1-bece-95e8d751f0c0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3dcaee90-027c-4b00-b243-71059a3ddebd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2c248199-7b04-44c7-9819-f0e02f169ae7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5da5ab8a-e308-4a95-903a-34275e1307c5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_WillyWykes_original.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6c407de2-cf83-4a0a-91d7-cc7f29301e73}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3c6996d0-43a3-456e-b25e-bb103babb736}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Havana.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6a596ada-09a3-4dde-9825-66ed19cde66b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d3683957-7f0f-4598-bd00-ce3671bfccab}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{26db0bc4-9a74-445a-bf9d-b16115faa710}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c6508c83-191d-4c46-91eb-579d96884ee4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d523ed89-fb5e-46ae-9e0d-213f224efd38}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{24ddd8ed-1c45-49c6-be35-e7ef8981c9d0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3eb9c811-62f7-4ac3-84ba-f37ed0086ca5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{88f75719-a2ee-4560-ad20-7aefb7d888ad}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Return\{80eccca0-cd31-4232-b793-ec01d84d8d81}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\SillyMarch.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{20804bff-27db-42a3-9ef7-e34f4531c0a5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\NightCarnival_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{51bf26a1-d1fc-42a6-a4b3-5bdbeeebeefb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{c427a829-cef5-4f88-a201-66b6022ca77c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f2a14371-e4d0-49b1-ad30-84bc7dc73816}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d2532187-66c8-4434-ba9f-c87119324368}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1234b081-bbf9-4835-a1d5-966ec5427223}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{065154ad-5e0c-4194-83ef-f87339d1a062}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bb6a1f20-b2f5-4aa1-9f63-c028715caff2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f68e1f42-f256-44bd-aacd-e2773150315f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3d2cf870-1152-4967-9348-d6c3abd98282}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ff0a27e4-ebca-4a9e-a986-761f7a5e8ac2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0c6185e1-78ea-4ebc-b5a7-8bbaf161ad61}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2aae415d-8483-4f68-bf7a-e91b2ecad8ed}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Master.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{97237de6-b6eb-47c1-bfff-259e591b1ef7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5606dce5-c430-4e26-92b0-457ead4efd02}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c922478f-2378-4a15-9b09-dc02a59d9cce}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7fb0deda-8b9c-44f6-8f9a-fac6a07eebb6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ebbcb35a-8909-4179-8c9d-12fd0ff791d2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{9b36ca1f-d4ea-43be-b3d9-34e7ca2d23cf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{46043759-8e89-4407-b762-71db6afa2fca}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{919bbf79-8297-453f-9a06-2a4e243faa49}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d87e9698-f73a-4bd1-a8b3-015eeb538831}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c01b3382-d489-4884-a74e-ec78b1151f80}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{334de378-5d47-4e75-b6c2-24d539ec8f29}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1a86e81a-045f-41d9-aca9-3261eb5ca04b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fcad2ba3-a505-49ab-adc4-46a8e777e718}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{86f73791-2565-4fea-b431-50aed1dd4a49}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\UpToNoGood_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{ef236db5-5ecf-4f62-a364-41c6b58eb327}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Icicles.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{2c34c73c-34d0-41cf-9ccf-599c5b4cedfb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{27a93ef8-efda-4c5c-85b4-2d98dd890ca0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1c0bc74a-7575-4638-b8c4-5e43149de051}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{652408ca-bde1-410c-8b31-3f4594b5fdf8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{d19681a9-caa1-48d1-92af-b53db75b927b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7b232079-135e-4839-942d-0d8daea77970}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Pachabel280.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0206837e-aadd-4883-b855-2c56d463c886}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2d42ec3e-0fb6-465c-833e-b808b5075bfe}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{25aa65e1-b321-4a6a-be89-b1b3e3f58bc9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ef8336bc-e868-44a0-beff-82ce98848459}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9958a324-7c87-4342-80c7-d12d81f4ed30}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6ce6abb1-917d-4c1a-967c-c5051674316b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{864ceb3e-74ab-4b20-b1aa-b2d093637de9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8c767c47-0a36-45a6-973e-1f91f0cc52a5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5ea3dd4d-9c16-42ce-a212-13a66f0259e3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9353fd11-25fb-4870-be05-0eada8b8bbbf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4ccfa64b-b583-4f3c-8b18-cd0003aced6d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{133b2c23-91cb-4cc5-9e5e-6c8b483ed301}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7e22dccf-e124-4eca-9c3b-48ab98a4aa1f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{29ac9e1f-5cc1-48c2-af08-9cc1fbb3ca59}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{698dd864-af2a-4e51-89fe-fca1a9b55b36}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{2acffb20-a1aa-4715-a74d-d825e96deb7c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\DungeonBoss.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Autodrive.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{873e3603-dd0d-4463-8b08-1e736439b7e9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{befa8bb7-f083-4245-b469-0a16e218c6f6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7979012f-2280-451d-a59f-7644a96aaa89}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2f8ef70c-b34d-42db-9997-a5b66e94c7c3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c5e2a5e9-f2a4-4f92-b373-564324aba321}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a432e94b-1d00-4918-bc8f-633e47771154}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{713574b3-8063-4772-9d27-bd401f5d59cd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d870c5d3-b3eb-4eb6-beac-1163094b66b2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f30293ce-f869-4915-b2b4-c9278a78c6d5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6022e70a-45ee-4ba3-8c03-dfc6849b7e76}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f4c4c72f-5953-4406-ad9c-7ef5f506887f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{22efd93a-6480-4fe2-89c5-37b33963e2b3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bab642c6-3caa-4a4c-8b06-d60f793b8d92}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{dae2771e-d3b3-4ded-bb0c-1289a44bdfca}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{06fb4392-24af-4f6f-a595-61d6bf2b321f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d2ddc5be-8491-421d-afb9-6e7d7eda556f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7b34b476-56e9-48a6-9667-b3c284949d67}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{dc9cf39c-2788-48c8-b169-dfded7cec6bf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{47d09c11-07d5-45af-afbf-547ab74a3f13}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{63e41116-370a-4c65-b563-357cf70a0bcf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3052d242-f1a3-4658-a1c7-f692c3b1a426}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4f3955df-ada6-4154-aa82-959e0d8712bb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{05801296-d740-453a-b099-2237fa3ea7ae}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{e99b8666-4780-4d90-b15d-87f135be72fb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3068d8dd-57f2-4325-82fa-5f4ca3032a22}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Magical.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a6a41176-c7e3-420a-90b9-d78471e828ea}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{146e6824-d42f-4f7a-b308-a0d63f09c457}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{33b12501-0207-48f8-935c-0e45453c1fa0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f4235393-6bd3-4729-bf40-50e156f9c9d1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{be39162b-1f8d-4297-97d9-26aa2764508b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{18c85d1c-fc37-43ac-8d01-d06cceece877}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1c4b8a37-88e9-42ce-89d6-5bba6fc4dfec}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fd9735d8-0a86-4f4f-be52-5bf193bec2d3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\Ambient_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\NightCarnival.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{f5276fc6-00ee-41e2-a63f-5bea404cd1de}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{58e1d75c-4f05-4bbe-872b-b315b5fa8d24}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2f0640d0-b2c3-4f51-9187-58ec6ee0159d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8806979b-4585-456a-af51-946216ea51e4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fa61ba50-eed1-4989-b8b0-43772ecc243e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{82ce639b-e5cc-4ef3-b07b-0cfb5ba8b1f8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cf23dbfc-acfc-4e97-8ba3-e041e12309ca}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b824ba5f-c881-462f-865e-f430f0cb93ca}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{16ee0f63-3936-44e8-ac46-45f4de817776}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a5ce903e-c6ec-4f93-8820-367e3a23ec6b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{a5295199-dff8-49e3-ac5c-2f97707ed4eb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8044dd1f-67af-48db-9108-aa7542b0cc72}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{08db287d-7cf0-4f6a-8ae7-a3655056b091}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0c752a99-adad-40ba-9eef-e3a34f3d2598}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{287c0025-bb20-42fd-9928-acdb8892cad6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6b719090-d887-40a3-9697-a631bd04b391}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{31f4a095-0cc6-48aa-8180-c282dc77a8e0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c1830e8d-24b8-4077-abe7-56b29a59ea69}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b7b15e9a-6359-4c2f-b7bc-b80ffea81885}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{763d736a-21f9-4ed4-984e-24d6b40454d5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3544ddd5-4061-4784-9c8f-21331df244df}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9dfe0360-43da-43a8-a194-09fa76e385c2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{0eb7a6a9-e4de-4216-9d13-07d9c9d29934}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{734d25a1-cc5d-43f7-bd86-3e39759aed1e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4e259ae6-ba5b-4c4f-ba24-4637b2d52072}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{a072b1b5-d9ba-421a-bb10-b61e5d5d4b49}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1fb6a603-9f13-45fc-8b0a-a60790c2d575}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{481b0e6f-138f-42fb-984c-d0fe06c096c2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6a7b9f03-534f-4629-b4fa-49057b67065f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\Default_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\Adversity_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ee4440ca-5e35-4dcc-b8c0-4b753dd6f14c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1c7aab5c-80c4-4ff3-9f25-cdb80ad6cd1d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5d17e4f8-c211-465d-87f4-17d928a48221}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7edb531d-0646-429b-97db-fab9b252444f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{65656daa-fd95-48c9-acc8-36d4ddde4cb9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1c04f136-af64-47f1-bfc0-d2cf1ffb90c0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{84696ef1-0e69-4af0-8c8e-54432cfeb55a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Baroque.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a0319c6f-20db-447f-ad68-164b1ea64530}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{56e08a92-e121-4964-848c-e5f69665acca}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b39f59e8-57db-48b9-826c-16ce02a8210d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4d559b8c-7484-4ebe-8a6f-89b78d025a96}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c3816908-9821-4792-9f80-5419fda47d9e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{89a481b4-a524-4569-ad7d-ef256da271af}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\SnapshotGroup\{662dfa01-463a-4538-be6c-db562a0a11a9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a7df068a-832c-48ce-bb16-ab67ed817772}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{343e704b-6bf1-4600-9ea5-2ea51f41a58e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b92b1e79-359d-460e-957c-947639ad553b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3754ab0e-7883-4258-b581-f167d741188e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Asset\{4ba7c5e0-fe66-42ff-b2a3-cbb13d9aa5b1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{191d840b-0595-4913-8c62-d3458246f793}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0c41f595-59aa-4b37-966b-0ff040241626}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bb358fc5-e6d1-4f8e-beb1-3dd68232ef41}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fa82e6f2-eea0-4eca-a735-c344e4b40360}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{b67428c4-b564-4a3d-b476-856dfabb34e0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{659cf4c9-3f72-4d55-8c4d-5807bef1ee40}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{307900a8-d96d-4ce1-8396-68926bbf47ac}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3cbf351b-0054-4c3e-ba78-a9f971c43b7c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{dae62676-7c13-4211-b922-5c9c2b598c5c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{eb7cc6c4-b2a2-4a73-81d9-dc574bc7b920}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{98865c67-5911-4425-a9fe-3b59bd2f6e21}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{04f6bb34-0e40-4ba7-b1d3-701a85517fc1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ea2a9dc9-877e-4354-8ccf-117a2dff7b93}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b04f33ea-74d7-4c89-8bb1-12087a4edeb2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f382ae80-8770-4618-a684-27d5e0edbc27}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c3e5f942-38f5-4162-a59a-33bb3d15e147}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7a212f69-03d0-46ca-b97c-4f3b75b16211}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{344a6c6c-d070-4d6d-a3f3-6ba716beb038}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ce59a491-a4dc-4b31-8401-f161bd386dff}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Chiron.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{776c36c9-7d2b-4b29-b004-fa8cf03fc5f1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{831857d1-359e-43d2-b6a4-6c0ae5f5f9fb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cc31b519-3bde-41dc-978f-bb842c40eb8b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{9a637cf5-0351-4fa8-8be8-64630d0db50c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6ddd5cb0-6d68-4d50-b88c-9aee037bfe1c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{3acee559-79d4-4535-af4a-1395f8a38d7e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ae43b616-d620-4b47-b1d6-e6295242a2d5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9c5b40bb-00bc-4c6e-b013-74b4bad87aea}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a4cce0d2-3229-4247-8f3f-c3617ec39a58}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5e7eac3c-e2fd-411c-9b97-ae01f18d4b1d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{14ac2b10-706c-4d64-a13a-55429f7e1507}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cd216b04-3899-4652-96a0-5317ceced936}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{593bf250-e7b1-495a-835b-593355c6ea2d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{10dc6d63-a00c-4fd8-8ba2-651ae69277ab}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2d49b578-97e4-4a3b-864a-e854ab959268}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{5040499f-aa0e-4a25-b790-2252c6c972a8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{0ce8ca7a-10aa-4709-92ee-b7cdb6d0394d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f9930749-511c-4f4c-9281-d45555112fa3}.xml" />
+    <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{96d4778f-61ec-4f67-a987-687954474a60}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{838dc4f8-95bb-41d4-bfbb-c2427dc085c0}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{e2b8a968-7aea-49d2-baad-a77a8b13abfd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4256ea22-3a38-431e-ba94-392acccca060}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{900e8669-8e44-430e-9a72-2b803b94d390}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{430dfd55-693a-408b-b9df-5269c1cba46c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{f09a4a7b-4986-4e47-b91e-3baf80c85aa1}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{981759bc-f0ef-40ec-ad99-02f410b827cf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{19089415-5b34-4b12-be41-25451a3377ce}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{07d213fc-afc6-4d9d-b67d-11c331f30030}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{49484f5b-ef86-4db5-ae9a-459ee9509310}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4fdd0250-34e2-4135-bc05-067ed9679566}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2a4d773c-8289-49d6-92a2-2894eb5545a3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Anubis.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{610e17cf-3864-49a1-bd96-98eb12da19c6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3a58fb07-6709-4d7b-9e38-a2b6bc8bc6d7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7c22b26e-636d-4412-9bb8-3ed60f66ecb6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{218641fe-e159-4e47-be35-5b7151e96fbf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a4ab75aa-583a-4154-9b31-8cda8688517c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8977a2ff-b3bf-4d51-b649-cd86347f8174}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b6fe5b6d-99a7-4824-9624-4c4dc9d69f9d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{52daf9ed-eac8-4d30-81b8-04da217a250b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b7d745d5-ef6d-4320-a288-005c1e811069}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4354988c-936f-4309-9322-bac63d888c63}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e9670a7b-b0e0-428a-96da-e54659066a80}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6b3fb382-e0d9-44c6-8bc5-676d3be2b341}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{19e67563-ee03-40a8-b02c-68c9d8f55086}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\EventFolder\{031f65d3-dcf5-4cc9-bfe1-e574966c17b6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5d03f8a5-357c-403c-955d-a95936698455}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Ambient.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ea805143-2619-4ca4-a6fd-40b5e0023a7c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{864e09eb-50de-4f0f-94f5-443625fa4d0a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8116efe3-f124-432d-baa3-acf9d78959d3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0a5461eb-c259-446e-ad2f-8c6c159bf9cd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\BankFolder\{aadbb3c4-7479-45ba-bdbe-92bd174c6385}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{caef1a37-dc3f-46f0-8b0e-14e80f368f77}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7fb20f37-7091-4084-a1cc-fcd4637f223f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f2e9d406-45ea-4c68-979a-8fa9ac9f4435}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{e024114e-3c94-4b75-ae23-7fc9b665718f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{21be75a4-71f1-4749-a08a-edf01fb91b22}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f68b4f67-a7c1-4ec9-9dcf-a442eb08c583}.xml" />
+    <None Include="Assets\TextMesh Pro\Resources\LineBreaking Leading Characters.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c3a14512-a523-4736-af9b-9a482d1a6a7e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{925ba393-0128-4bbc-a1e4-697ac9a5d6c1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\EventFolder\{0adfcfe0-d342-4308-b6a3-b6e349df8835}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2a77cd3e-6244-456a-a16c-70ef063c0add}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a183285d-014b-4ac8-8ed9-99f256f217ae}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{56470034-89b4-43cb-8834-b72c14730a88}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{deae4d15-f88e-45a0-9fe3-92d6551a88bd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{426c9f89-4562-4371-9b9e-74a614ece0c2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{974b5eaf-f5b4-44a6-8aa9-0db7aefab097}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2aca7cac-cedc-4c8b-ad7f-4cc1cd729696}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ac311a3d-dc32-44f9-9d05-ea9c5e68a531}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f06156e9-50b7-41be-b7bc-2e0f2d30a622}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d7a1fd7a-2e8e-4de5-8d8a-fc781f013538}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e8279965-abe1-42c0-822f-455606358606}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e93c3dde-2371-4aa5-a49f-f4ed0ae915b4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5ab9fb81-7536-4139-9013-7683b2794b8f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_ElectroGrind.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{48fb7d30-60ff-4550-8938-30c5ce151c7a}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9b9306f5-c14f-4dd1-a7e2-f22a432ba304}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0a7c6dd0-99a0-4a0f-ba3c-36f26aa891db}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8050bf8e-6122-4bcf-8d98-5b1ba847e050}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{24f0992d-5482-45c1-9798-c8bef7256311}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4770486c-ac9e-487d-b01a-34fd94f5f972}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{2e217b9f-fe59-4b16-bee1-a3c6d7012616}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{b426a3b0-37d3-487c-b924-5ab72c4b7d75}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2fa0dd9b-8589-4afe-b234-7cfdd6fb9500}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{01054c90-e2e1-434d-a9ca-024fdb67efa6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{590e3f38-f9bc-4879-a502-ba467750bb49}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{408f7100-5dfc-45b4-b45c-d08b5a8dff36}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1e69a87c-e0fa-46f5-862d-16f29e7b8cb7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0f68b609-b962-42b2-83af-fc4e719f906b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{90c75353-2b29-4d42-8bb4-893e47a71d81}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7ede2783-a38e-49ff-bd69-3eaf8c74ee7c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\EffectPresetFolder\{1ee02c3d-ee82-4dbe-bf5d-f416a9858274}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{64d7726c-b9f6-4a0f-a47b-1bab46f17a25}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f74805ef-dda9-40be-8379-752c25375127}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6fd19cf4-76a6-4509-b7f9-d1ceab924f05}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{57f45513-0bfe-4d1e-baa1-3df5937b8e64}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d33a487d-6fc5-44e1-9b4c-b78ce585c0e3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\EncodingSetting\{47c31306-5576-443c-b165-45a8d3eba7fe}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bfb7c3fe-fb1f-4e82-a82f-4f65674c0550}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{84ff9a30-2502-4f71-9818-81d263cf925b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{bf67f4d1-0ecf-4225-87c5-fd693d9e7296}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a7504c9a-16e2-422f-8642-99bf9222d89c}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5695d1f3-25e6-4efb-8133-94e8fad092a0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{70245939-5f47-4ac7-871c-c8c46ff2cf01}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{62f015f3-215d-4f0e-98d9-5e9903eca646}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e9ab9748-734c-448c-8e3b-c373191ffa15}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d30cad93-440a-4d4f-b719-91f444be397e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\Scenes\_PleaseReadSetupStepsInDocumentationFirst.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d2e37290-7ad5-477a-89ff-b8d6a40a5b87}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6e2426ab-b297-48b8-8597-6d05f8d6c40a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{74f5b0f5-11e9-42cb-9e54-1b524338831d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{90dca255-d3e6-48d6-b43e-d9ac7449d42c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bc14d7a0-f56e-45d1-93ba-13b5b901ef26}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\ThreeBodyProblem.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3a594d5a-ba41-42c0-b645-428abf37f868}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{5df258c5-037a-40a0-83e4-90c7033a8125}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Ominous.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{07666dfc-147f-424d-b94c-96a4c9a3c19f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a722a8f1-166e-4e26-91ad-cd771a90d405}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{23c62802-d45d-47e9-b429-e83736a78d7a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{94081ac9-9dec-4988-a7bf-d2ed9201f5c7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5a824b53-f31a-4c4e-8d69-f17050c62bfc}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\Lullaby_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{384528a4-3f83-404a-894e-7bf330779155}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1ef6eead-c78a-4055-80b3-6723ba93954c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{01febe2c-128b-4efd-92d4-a9b9e17916e7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{eed491d1-df2e-411a-98fe-af23a459ffaa}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6dfd625d-f6ed-438c-848f-8d305da91e32}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{18215b34-f8ef-49af-9b4a-a7fd4693f9d6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f262cc00-edcf-4c47-9f7d-6234e03ac218}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7336448a-91c9-47de-8e67-411621316392}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{d1dc4dca-ab1a-4c16-8da6-257dbddc123f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{93416b16-e316-4202-9cc9-5590f5e50d31}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Macbeth.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5df21c78-301b-4702-a11e-9a8a38db7aff}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b485a9a0-a737-4b2b-93f9-037a058d8b2a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f7b3b00a-36c1-4d87-8041-1d74519818f4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{65677fbc-2347-4fc9-b27f-14b36d3dd0fb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{37ad2e9b-5598-48bd-b24e-87248a258129}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8beb6026-6f0d-49d6-b735-722da8741ba6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fa61dc1a-c5a6-4899-829e-0dc265aa7e6c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a0ba1be2-bd60-4aa8-8d7a-e9cabff5ff27}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{01c5720d-fe74-44d3-99df-b24d0f3bd260}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{009bcb7f-f875-4078-a5af-12457f4a65fd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_GhostRanch.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ae949319-36ae-4cdf-8cc3-778c2d7cfb5f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{9ea1050a-9f3c-456f-92b5-575ad53668ca}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_PlanB.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b489e7fd-3d5f-4fb6-b652-cf75f3c4a717}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\OO_ShoppingForSimulations.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{95afe20e-3ba9-4d6c-9b35-8c0f190f0b83}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b60e7f64-e47e-4e80-a189-f5f560081a7a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_LateNightTrain.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3ec7ca10-df37-4063-b793-4f44bd4d11c8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{46c2e663-1a48-44d7-8ee8-cd24a3f17104}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Documentation\Contact.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7d22321f-a6de-40ac-b332-5ceb0b17a76e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\InstrumentClips\Default.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ff3ef422-f200-47ed-9eb2-75d330b054f6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Wistful.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6191eb2a-0481-4d5c-87d6-3aca33165a1e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5d7d73d1-a4f4-4e69-835b-f358c02f2bf0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4c0cbeee-57f0-46e5-9bbf-5e027b4550b9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{509e4065-43c0-45ea-aa83-d98a9e4ef08f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\LegendOfWind.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Winter.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4b6180b1-261b-4f49-a5a3-6efe2848665b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\GeneratorDemo.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7d5ac2a7-b748-4cfc-a65e-c07e36bfcd96}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{2a224eeb-d8f3-4497-b3d6-205d46ed58b5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9715c518-1a53-417b-9834-e95c3c45b71f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3fe9625c-a527-4a19-8f8d-0ff3776f1f0c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ccfe75cb-5cb6-4d35-b43c-46581a661bb0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e96b401b-e94c-4a88-b07f-baa2d2ef7be3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{84e6813f-c4c7-4a93-b8cd-a4227a1db562}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{9da8cf1a-3c62-4415-80c9-90b22580d18a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4a20d014-cf5f-432d-b2f6-136d63d7ed86}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7c1d56b2-5b8d-47bb-88c4-8dc28b7dc03a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d081be7c-618e-4a16-b8a4-95f56a2c373b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5abb87d5-bfa7-4900-b015-9916cd1e206e}.xml" />
+    <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{09674ba6-2952-480f-b68d-45d22f92deed}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{068c240b-9bed-412a-95cb-3b49f18717e2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{559cc562-d2f7-40e4-91c0-6a97929c5e51}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{eb681813-e7d5-4a35-907e-8c1d8310f648}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4444acf4-f042-467b-b36a-bfcda797f70a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a96135fb-7fca-4c92-b7a7-edcf3459ca62}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{8b49b183-d99f-4639-8393-68fe48045ba6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b16f1401-d0be-4458-a036-0afe001e85b3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6fb9bf8f-4ba8-4844-b41f-ce50dbe21f31}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7717fefd-5a50-4359-abcf-e9e8e4a3d1ea}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{2a97f82c-33d0-4e5a-8f89-6ffd871f8e69}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{cb1efb5b-4bd0-40a1-91f4-a85d1e9ff3e3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2303d5d2-d9c7-41aa-ab1b-84cdecf0f273}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{71ac3c40-2202-4bb0-9225-d60c9b5362b3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7e24b31c-277f-4f64-9123-22ef734ddcf4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{10765ed6-2060-4ff4-803f-0fe3893abfb4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Mixer.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\NightCarnival_GroupBehaviorMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{510e6038-5646-4c55-96d2-3ea584cc1def}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Lullaby.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{7a798c36-b4db-41ad-9aa7-b62ca0cd93a9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{12fa97d4-251c-4b25-9dc2-ce1a34ced5b7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4839c80a-9670-4340-9560-4b2adf8156ed}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{99054af4-16a7-45dc-a81e-0776f3876503}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b1a17f6b-9893-4ee2-88f0-236b9b8ae0ec}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{21790d1f-beb2-4619-81cf-9fc4a5b6dfd6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{906c75e1-f2ac-4c14-ae41-b2724d7e8ec2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{697b75dc-20ec-46ae-9019-583693e90822}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{061c7637-2b0b-49f7-9b8b-2a4978c0f697}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{d85b503c-d9ea-4f8a-9e5a-4f63a664c9db}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4644a66a-2168-49dc-855b-efc288bd8425}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b7aa2273-0cee-4ad2-9f2a-393350d02607}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8f7f51c4-da6a-4e01-aae5-669830d7bb05}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5241d87a-7c49-446e-85b5-5362c49efc33}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{a8351682-3307-4fa4-8190-88bd803d6a17}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{65016cb3-ee3a-452f-a35d-408f5ebdb1ef}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{81afad77-67b6-45c5-b107-0c0eee090d0a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{df7fd56e-034b-404b-882c-b23b5850283f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_WillyWykes_synths.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{cf61ffb7-1755-4ed7-8057-dc56827e971c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4d696673-34f1-46ad-8ede-5ed7a365ef28}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8ce0bf3a-2478-428d-86c7-81e68a87debf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f8a39049-03ca-48aa-b0db-0470c6674df1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2345de7c-de5f-4db1-a8bd-c9fd6c69be35}.xml" />
+    <None Include="Assets\Shaders\gradient.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{013ce9ba-a07b-450e-9cdd-b877db4a393d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d3d68c82-536c-4df5-bb15-ec8878559677}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fc93adce-7a64-4248-9121-659f4889e0e3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5e1e81f0-821f-442c-ae1c-a981669832a2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{2af507d6-fcce-4267-b208-ae931d639e01}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\DefaultConfig.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{95214276-0ef1-4304-8991-5195d26e3052}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{dd4c5f26-394b-4cd2-8218-4f2984f01936}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_BoleroTango.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8f36e190-c536-4a6d-9ec0-46767d743968}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c525144c-7415-417e-b7b5-3d84568238fb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1d46433a-bc41-4665-a0f3-81230435246e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e9ba4961-8887-49bd-bf5b-781cc1b30a5f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bd6c8591-5311-42a0-af3c-53fa5e1804ae}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1438ed64-ead3-4656-87f9-3dd058aa3fe1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2cb9ae83-a008-430f-ad44-686a85734a65}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5737f938-832a-47e7-982a-ee726ffddedb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{35ff6dd8-8e0b-4fdb-9d05-a5ec379b8c8c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c6ac1bee-5f11-4bf0-8777-d84909b3cf7e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Tension.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{637bc1fa-266a-46d4-baa3-aa27ac5cfe9c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\LegendOfWind_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{611c09e7-5772-4ad5-9339-6d31da2a2b2e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{114d704d-0964-4040-97da-ff043c459fe5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ce3c991b-44f2-49a2-ba20-cd8bfb53347f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{93f4ba46-dd92-4c76-b2f4-913e553f608e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{636200d5-e836-49a9-8364-e2d45a5c60e1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ecc6b4bc-2c38-4af5-9644-1225b4afced6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7f2e953e-3993-4747-aa43-52de6d207d8f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Tags.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{09643ba8-6333-4d95-98cb-6b35d35fcd5d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fd54007f-4661-44ae-a8eb-76159db737fb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{abb15d3a-31b4-4266-bdf9-0d48e388f916}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{b60f7a2f-e785-4634-b04a-c73b4594bd6b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{acbb272f-5991-457f-bf99-0c54c4b9b60b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a4f2f166-da4b-4ef8-9b24-06a046720fe8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{89aed88c-64c3-4bb2-ad25-aaeaa0fd17b3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{04bf5918-c532-45c7-8e72-3c185d005229}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{60c281ec-5c41-4135-8422-e0e094073b6d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{10ad7106-069a-48ec-bea6-78369d6fae11}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{93d4573f-30ef-4d97-b2de-cc3a62e107b9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ef060466-e58f-42b0-9175-98edb63ffda2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f83178ce-460d-49b2-b8f0-2b72b95fa29e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{01b197d1-ef37-47d6-a6bb-73a861f89aad}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d62ef729-f783-4f09-800c-873f99d772ae}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1ff124f8-7f85-4356-a945-600c86d3e76e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a6cb7e17-b640-4c57-9ec4-1e113a9da0ee}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6e27294a-f92b-4e19-8f0e-08eacb7f76bf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8a832823-1e81-4caa-b7af-ffa65fd0ea19}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4c773ff2-1702-4cc6-addf-98001007dad1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{12e65468-d5d9-4f64-ba1a-4646fc8b63bb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{9fff8605-378e-44c4-a1cc-e8d126004a60}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{78e1dde0-342a-4e36-ab6a-162c2794e440}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9b0670cd-d3d5-46aa-ad36-abc0981deb3b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a1457db7-5b37-40cd-8c2b-5414163ab342}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{f11cb60f-8800-453d-a100-c6dbf730a012}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c892c125-d368-49f1-b1a6-0e78843dde1f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1d1f991e-90a8-47a6-bc42-e72e91369491}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2c709548-b61c-4478-99ef-eea68f2482ef}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0d9b2a4a-2108-49f0-9c2e-04a0c53e69a4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a81a6438-a1c8-4b94-a8cf-e19b9a1492f3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{7e86fd8a-c727-44e7-aee9-599246e6ebb2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{084372f9-9e58-4f20-874d-b88681c80b40}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{056e2259-2998-4ce7-a406-156b59e44661}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5e6a7dd7-e45b-4755-bb38-728642ed905b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\Adversity_GroupBehaviorMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{90fddc44-64d0-4744-898f-eb6c97c54823}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c43a9830-fe1b-4387-aaa7-fca5d2a9a8e3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bd0fdb0c-6605-4e4c-a1f6-39f172814c53}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{708c5fb2-a9aa-4406-92fe-abb34f1d879d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0cbd687e-923f-445e-8e69-e4c73f35bf4d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f38aa681-34e9-4317-b007-f11fb997b32f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{e72657a1-15b6-4417-8279-12ca0ef83eac}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e04fa2f2-4ed6-43ef-acf8-10d03846e37d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{70687d97-e465-4036-9bd9-648e1a640f43}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{fd913613-6c98-4213-bf81-9a2437744809}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b17262dc-ea1f-4b42-88c6-e169f7419949}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a30bccc1-1918-4fd6-9327-05294fa50488}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4e8bd224-e9ae-4411-b6d5-cfd6e571569c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{89617943-6d4d-441e-a93f-ae78bf666fd1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{28dafab6-8b9f-4209-8cc5-8bc7c2e2b50a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0eb56e60-40b5-4040-ad5a-278c26a04fbb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e87cf73e-9a28-4347-b32c-6303938df40c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f044fcd6-541c-41ef-b0ed-34f373f70856}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f1d4dbf5-ac1c-4123-907e-66460ab3d690}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{580829d6-dc57-4288-ae05-6fb15dcc7365}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{16626770-59a0-4d5d-b4b5-7a98f6d6e422}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\ConfigurationModData\SillyMarch_DuplicateInstrumentMod.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{327a2ace-6d8a-414d-a3e9-d9b7062a4b73}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{16a2f7d7-c55c-4d55-996f-785cc2360870}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3ae145c8-aeec-4e4a-b8e1-a5cbc5c09058}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{edec3d86-6f4e-4ef3-943a-ccb845b5abda}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6fa52b8c-a753-49f1-abff-53ddc5aac5eb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{d4fac184-9d79-4970-9b17-4d6cd98c7a4e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{91d158d0-1c0f-4231-9d2a-623792d3beaf}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c913072b-0e52-48ec-9525-c06489c20dd3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7cea7003-2f59-4f05-a837-245ea0d29ece}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d3e7a06c-c735-457e-b20d-4ab5c1714a21}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{32c15652-e7b6-49e8-9eb0-6640f5bf2d6a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{22b6dd54-6b81-4eb5-bea5-4c1996fb9c85}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a584fc90-a27c-45a3-a860-e504e2165482}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ProfilerFolder\{3ff262da-872e-4d1b-8f9a-67391585ca0b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4ce63165-b8d3-422c-9e2a-c662849092dd}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1dd75ca6-0727-47ac-afa2-ac2bd740022f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{83c902cd-0a62-4a29-9f41-3fe88327c8b9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{8c3c330d-197d-43a3-a009-814ae16b9841}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{52bc9b51-c724-4910-9442-e0c408ca486a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0dae1ed5-5aaf-4ced-910f-c86e691aaa2b}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{686701e4-c0b3-477b-97bc-44c2fada7a66}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{0c0e48ac-b225-421f-9332-3e7527259045}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2d9089da-b511-4200-8cc5-2509fc3791a9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6d86f8f2-d71e-430e-8389-0bf77a776c62}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{25cc1909-ca74-468f-9154-064abe3f5bf3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{dce45ec4-6f90-453b-931c-d7dbf0ca5d49}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{687f0bc7-57bf-41e2-8a53-5f0880d9a092}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6ff9a06e-d662-4737-9869-7c416984c6ab}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e94d45cd-f6db-4270-9086-c07198b2a88d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\New.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f2e0753c-41ef-4ce7-bb26-5fe6977a66f2}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9bf6d069-d0cf-4c0d-8c0c-53e7af50b41d}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cb93cc17-ceb3-463c-8962-43ae25651809}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e4e2f22c-c977-4dd5-b8ee-b0b778993107}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8e426ea2-d9f6-4010-aafb-1e60dc4f9535}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6266c523-c1e5-4564-a238-4aeb1d332030}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c01e0056-d807-4a93-8b6b-8de08caea5d0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e6a929a2-2a2b-4ece-95f4-819c3e2f983b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0168bd58-7a87-42d3-8204-31506f2374d9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5138d939-b277-4be0-a3f4-71ae137be8d0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cef4480f-e0bb-4bb9-9218-cacf3682db8a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{b268d6bb-5920-4553-83ff-0ad1a1efb5af}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{20c85835-f097-4201-ad0b-54c3b9a58a92}.xml" />
+    <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{81e2b0ab-cdc8-4251-92a1-4a206a6536e6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{dff3a66d-933c-4220-8f2d-59309b9a1355}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{59610c01-5db2-486b-b82c-35592f062141}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1597e392-4977-4be3-a4f1-c1a6355917b9}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{1832b2ec-8871-4ec7-aedf-7d37aa980b55}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9d9ebafd-dd92-4682-8fe6-02bfdcf685be}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4af3a6fd-acb6-46ff-8167-ce3990ef8609}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d574400e-5ea3-4e7a-8639-a9696484f7f1}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8582f14e-a391-4a19-8bd1-58a416c7113e}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_Zephyr.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_HouseOfUsher.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fbf39474-bf1e-4832-8f3b-14aaedd5d2ce}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{85527fef-60dd-4c17-a568-9e1393bc374d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c9fe30b3-5df4-4481-9320-2726234f8ef4}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Asset\{cd113b1c-8632-490c-b5a5-f86392d4fa23}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4d6fa1d9-f07a-460d-98e7-dc59a61ad34f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f1ff7fbc-13ce-4405-8c95-b3cc87559a43}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7523e31d-0eef-44f4-b24d-21857a6296e0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{b941301d-8db6-4c75-9201-17885b2c4956}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Sneaky.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7e37c229-fa27-4eb6-a3f6-c0414d0d76ec}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{29f09844-67c1-4490-91cc-41ec4610c36d}.xml" />
+    <None Include="Assets\etc\pythonCode.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f0b716f7-f074-4dbd-a4ce-9c82524f3721}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{385b9cb1-98d6-41a0-96a3-af97d918771f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0d2af668-85f0-4add-911c-5578c18b764f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e1cfeab8-5aec-417c-b250-6eb87ef13a87}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{01345a00-30e7-46e0-8d31-858ffb8653ba}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{499bef98-25e3-45d0-8839-e75b197a0a85}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e47d1988-6917-444b-843b-362270252bd9}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3474ef2a-0188-439d-9323-7c7a87fba373}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\w_The Lake.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{34d3588c-d7f4-4de2-b6f5-3e3a0923624a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{351a17e0-61fe-4597-b531-360fb15acf8a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5db92b17-8d17-45e2-9b90-74a4944cfc7d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ad05f87b-e756-4319-80af-482a5e2a144c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a7af8273-6b64-4ca8-a10b-c778e0c8c5e6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{81356475-ee7c-4f41-9205-4f14ae40491b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{e65a6916-dc1a-453d-a0b9-e626b7d6aadb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{70ab479a-2200-477d-849c-2e3827649781}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{15c0f706-62df-4fab-b3d2-4f1459d1d607}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{417d2b26-8656-4ac6-a6e5-48e5cbf2fbd0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0a7486c4-7e2e-453d-83d8-85dd6265ebd6}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{c98b1d05-3190-498a-aa8e-0f19dbe0e6ff}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{45459430-8478-4ca3-b655-12653ed86d62}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{6d1664f9-8ada-4b28-a824-4e70a1cfeaa3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{d1c10d78-24bf-40f5-9566-aa71096ae9c7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{dc61cc7f-8401-496b-98bc-409d8b2c5e9b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9821a7ce-599b-4346-98d6-8eacb96485a8}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8dc7596e-6902-4c17-be00-b9c9a207a5b7}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8cd2adbf-5ccb-4f53-98cc-c6b82e014aa3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4b0a2cca-620e-460c-b9a8-8b7eb93ed30b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{cca49dd5-97f5-4ede-8488-946680d25513}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9e1fac09-73fd-465e-91a0-dc9884805312}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{11b5d108-42db-40b9-a707-79376b04b117}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{4814d95a-dc62-4999-b4ef-49fa8a9df13a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{040f5512-74c3-4f2e-a4e3-5ff5eb80a046}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\DataFile\{493f990f-c5d7-4cfa-a92f-fc4d9a3dc6a5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{2628523a-3b61-4d50-a08d-153da5ecc336}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{abe2ab49-5394-4afa-8f9e-8fe5dd8a85f3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{bad13f44-c2f4-42a6-851d-6b3d6dab057b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{06e64dba-e76d-4345-9475-2d14fdf85a02}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{4425452f-b755-4cfa-82bc-fee6539e497f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{73b09825-2573-400e-b591-357ec7f34c38}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{a0f9fc93-fdb7-40cf-8e06-4d4a22dd4663}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Dramatic.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{3e5b66ec-4b9b-4e8e-ab9a-80575ec236ab}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{36e31a47-3515-41fb-9dc0-ae992550a79a}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{5dc53411-3b4e-40ce-89e9-2c70368d7f3f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{27e09d8c-0490-4ea3-bcfc-7d7643dfc11b}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{fc787e0e-cd7a-46cb-953f-823d2691bf87}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{94f91c7c-0584-40c6-8e4d-f8d7b5174ede}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{9c5b8461-dda6-40bd-bfbf-2514f3c5e6bb}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Bank\{23731ab3-f4b6-4424-b1aa-1d8d681d1528}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{8d29035a-7d5f-4f37-a7a6-866a08f9684d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{ea59daac-772f-44a8-8d11-6f7aa9c9cac1}.xml" />
+    <None Include="Assets\TextMesh Pro\Shaders\TMP_Sprite.shader" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\Event\{ffe8ad93-53e5-4287-b30b-531eb0b5d797}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{26dbd346-eb75-43a2-ab95-1fc56661efc5}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGBaseConfigFiles\PMGConfigurationData\Moonlight.txt" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\AudioFile\{a21ab7c2-3598-4184-bb51-7f4f307e2c16}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{803235d3-ce0a-42e2-8da2-e0c2f53a7c0d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{97df12cd-bea8-46e4-94fd-86f00a19f2c0}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{0c1a5024-0822-4554-8c89-3d93fc52f39c}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{525a5f5a-a168-4159-8cf5-44fec928db09}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{eb4929e8-3905-43e4-8f3e-47239c3a5d9f}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{424c6981-7da0-497e-b496-5cb8fe9fd3be}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b74c866c-97f4-41d4-b322-6f80fedaf323}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b8a81ca3-0bc6-4e06-b0cc-b5823c6ae918}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{7aa5f0b3-f082-4228-bd3e-f9f59f72c0b3}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{b523f87f-1123-4b6c-8387-0988c4e8d5ca}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{f1c9b243-d8f5-43d3-b10b-877cafe9585d}.xml" />
+    <None Include="Assets\MusicGeneratorMain\Assets\PMGFmod\Metadata\ParameterPreset\{354e896a-5320-4a74-9f1c-8b516fadd205}.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.AIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ARModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.ARModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AccessibilityModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.AccessibilityModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AndroidJNIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.AndroidJNIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AssetBundleModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.AssetBundleModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ClothModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClothModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterInputModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClusterInputModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ClusterRendererModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.ClusterRendererModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CrashReportingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.CrashReportingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.DSPGraphModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.DSPGraphModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.DirectorModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.DirectorModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.GIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.GIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.GameCenterModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.GameCenterModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.GridModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.GridModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.HotReloadModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.HotReloadModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.ImageConversionModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.InputModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.JSONSerializeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.JSONSerializeModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.LocalizationModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.LocalizationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PerformanceReportingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.PerformanceReportingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ProfilerModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.ProfilerModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ScreenCaptureModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.ScreenCaptureModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.SharedInternalsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteMaskModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteShapeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.SpriteShapeModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.StreamingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.StreamingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.SubstanceModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.SubstanceModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.SubsystemsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.SubsystemsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TLSModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.TLSModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TerrainPhysicsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.TerrainPhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreFontEngineModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreFontEngineModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextCoreTextEngineModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextCoreTextEngineModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TilemapModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.TilemapModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UIElementsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UIElementsNativeModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UIElementsNativeModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UNETModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UNETModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UmbraModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UmbraModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityAnalyticsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityAnalyticsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityConnectModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityConnectModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityCurlModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityCurlModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityTestProtocolModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityTestProtocolModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VFXModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.VFXModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VRModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.VRModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VehiclesModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.VehiclesModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.VideoModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VirtualTexturingModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.VirtualTexturingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.WindModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.WindModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.XRModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEngine.XRModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.CoreModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.DeviceSimulatorModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.DeviceSimulatorModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.DiagnosticsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.DiagnosticsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.GraphViewModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.GraphViewModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.PackageManagerUIModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.PackageManagerUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.QuickSearchModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.QuickSearchModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.SceneTemplateModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.SceneTemplateModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreFontEngineModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreFontEngineModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.TextCoreTextEngineModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.TextCoreTextEngineModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.UIBuilderModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIBuilderModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.UIElementsSamplesModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIElementsSamplesModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.UIServiceModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.UIServiceModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.UnityConnectModule">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\Managed\UnityEngine\UnityEditor.UnityConnectModule.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst.Unsafe">
+      <HintPath>Library\PackageCache\com.unity.burst@1.7.3\Unity.Burst.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst.Cecil.Mdb">
+      <HintPath>Library\PackageCache\com.unity.burst@1.7.3\Unity.Burst.CodeGen\Unity.Burst.Cecil.Mdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst.Cecil.Pdb">
+      <HintPath>Library\PackageCache\com.unity.burst@1.7.3\Unity.Burst.CodeGen\Unity.Burst.Cecil.Pdb.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst.Cecil">
+      <HintPath>Library\PackageCache\com.unity.burst@1.7.3\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst.Cecil.Rocks">
+      <HintPath>Library\PackageCache\com.unity.burst@1.7.3\Unity.Burst.CodeGen\Unity.Burst.Cecil.Rocks.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
+      <HintPath>Library\PackageCache\com.unity.visualscripting@1.7.8\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="WebDriver">
+      <HintPath>Assets\plugins\WebDriver.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@3.0.2\Runtime\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.iOS.Extensions.Xcode">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\PlaybackEngines\iOSSupport\UnityEditor.iOS.Extensions.Xcode.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.iOS.Extensions.Common">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\PlaybackEngines\iOSSupport\UnityEditor.iOS.Extensions.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Android.Types">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\PlaybackEngines\AndroidPlayer\Unity.Android.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Android.Gradle">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\PlaybackEngines\AndroidPlayer\Unity.Android.Gradle.dll</HintPath>
+    </Reference>
+    <Reference Include="netstandard">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\ref\2.1.0\netstandard.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Win32.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\Microsoft.Win32.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.AppContext">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.AppContext.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Buffers">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Concurrent">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.Concurrent.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.NonGeneric">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.NonGeneric.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Specialized">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Collections.Specialized.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.EventBasedAsync">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.EventBasedAsync.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.TypeConverter">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ComponentModel.TypeConverter.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Console">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Console.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.Common">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Data.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Contracts">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Contracts.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Debug">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Debug.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.FileVersionInfo">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.FileVersionInfo.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Process">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Process.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.StackTrace">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.StackTrace.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.TextWriterTraceListener">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.TextWriterTraceListener.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tools">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Tools.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.TraceSource">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.TraceSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Diagnostics.Tracing">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Diagnostics.Tracing.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Drawing.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Dynamic.Runtime">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Dynamic.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Globalization.Calendars">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.Calendars.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Globalization">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Globalization.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Globalization.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Compression.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression.ZipFile">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Compression.ZipFile.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.FileSystem">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.DriveInfo">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.DriveInfo.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.FileSystem.Watcher">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.FileSystem.Watcher.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.IsolatedStorage">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.IsolatedStorage.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.MemoryMappedFiles">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.MemoryMappedFiles.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Pipes">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.Pipes.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.UnmanagedMemoryStream">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.IO.UnmanagedMemoryStream.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq.Expressions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Expressions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq.Parallel">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Parallel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Linq.Queryable">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Linq.Queryable.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.NameResolution">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.NameResolution.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.NetworkInformation">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.NetworkInformation.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Ping">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Ping.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Requests">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Requests.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Security">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Sockets">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.Sockets.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.WebHeaderCollection">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebHeaderCollection.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.WebSockets.Client">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebSockets.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.WebSockets">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Net.WebSockets.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics.Vectors">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ObjectModel">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ObjectModel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection.DispatchProxy">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.DispatchProxy.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection.Emit">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.ILGeneration">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.ILGeneration.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection.Emit.Lightweight">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Emit.Lightweight.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reflection.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Reflection.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Resources.Reader">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.Reader.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Resources.ResourceManager">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.ResourceManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Resources.Writer">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Resources.Writer.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.VisualC">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.CompilerServices.VisualC.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Handles">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Handles.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.InteropServices.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.RuntimeInformation">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Numerics">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Formatters">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Formatters.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Json">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Xml">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Runtime.Serialization.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Claims">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Claims.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Algorithms">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Algorithms.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Csp">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Csp.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Encoding">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Encoding.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.Primitives">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Cryptography.X509Certificates">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Cryptography.X509Certificates.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.Principal.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.SecureString">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Security.SecureString.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.Encoding.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.Encoding.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Text.RegularExpressions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Overlapped">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Overlapped.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Parallel">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Tasks.Parallel.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Thread">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Thread.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.ThreadPool">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.ThreadPool.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Timer">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Threading.Timer.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ValueTuple">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.ReaderWriter.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XDocument">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XDocument.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XmlDocument">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XmlDocument.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XmlSerializer">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XmlSerializer.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XPath">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XPath.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XPath.XDocument">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netstandard\System.Xml.XPath.XDocument.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.InteropServices.WindowsRuntime">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll</HintPath>
+    </Reference>
+    <Reference Include="mscorlib">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\mscorlib.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Composition">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="System.IO.Compression.FileSystem">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.IO.Compression.FileSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Net.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Numerics">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Numerics.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Runtime.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceModel.Web">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ServiceModel.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Transactions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Serialization">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2021.3.10f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.Xml.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InternalAPIEngineBridge.001">
+      <HintPath>Library\ScriptAssemblies\Unity.InternalAPIEngineBridge.001.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VSCode.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VSCode.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.PixelPerfect">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.PixelPerfect.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Shaders">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Shaders.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.CacheServer">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.CacheServer.dll</HintPath>
+    </Reference>
+    <Reference Include="PsdPlugin">
+      <HintPath>Library\ScriptAssemblies\PsdPlugin.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables">
+      <HintPath>Library\ScriptAssemblies\Unity.Addressables.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.State.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Searcher.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Searcher.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.IK.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.IK.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Path.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Path.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEditor.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.SettingsProvider.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.SettingsProvider.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Rider.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Rider.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.ShaderLibrary">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.ShaderLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>Library\ScriptAssemblies\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.IK.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.IK.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.ShaderGraph.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.ShaderGraph.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipeline.Universal.ShaderLibrary">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipeline.Universal.ShaderLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Mathematics.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Addressables.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Addressables.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Common.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Flow.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Tilemap.Extras">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Tilemap.Extras.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Animation.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Animation.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Tilemap.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Tilemap.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="PPv2URPConverters">
+      <HintPath>Library\ScriptAssemblies\PPv2URPConverters.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualStudio.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualStudio.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Timeline">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Core.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>Library\ScriptAssemblies\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Burst.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Sprite.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Sprite.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Psdimporter.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Psdimporter.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InternalAPIEditorBridge.001">
+      <HintPath>Library\ScriptAssemblies\Unity.InternalAPIEditorBridge.001.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.ResourceManager">
+      <HintPath>Library\ScriptAssemblies\Unity.ResourceManager.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Postprocessing.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Postprocessing.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Flow">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Flow.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.PlasticSCM.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.PlasticSCM.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Tilemap.Extras.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Tilemap.Extras.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Services.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Core">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>Library\ScriptAssemblies\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Services.Core.Analytics">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.Analytics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Burst">
+      <HintPath>Library\ScriptAssemblies\Unity.Burst.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Postprocessing.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.Postprocessing.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Universal.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Universal.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.Shared.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.Shared.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Services.Core.Environments">
+      <HintPath>Library\ScriptAssemblies\Unity.Services.Core.Environments.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Animation.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Animation.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.PixelPerfect.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.PixelPerfect.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Timeline.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.Timeline.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.Common.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.Common.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.ScriptableBuildPipeline">
+      <HintPath>Library\ScriptAssemblies\Unity.ScriptableBuildPipeline.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.SpriteShape.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.SpriteShape.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.ScriptableBuildPipeline.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.ScriptableBuildPipeline.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.RenderPipelines.Core.Editor">
+      <HintPath>Library\ScriptAssemblies\Unity.RenderPipelines.Core.Editor.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.2D.SpriteShape.Runtime">
+      <HintPath>Library\ScriptAssemblies\Unity.2D.SpriteShape.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.VisualScripting.State">
+      <HintPath>Library\ScriptAssemblies\Unity.VisualScripting.State.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="GenerateTargetFrameworkMonikerAttribute" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
